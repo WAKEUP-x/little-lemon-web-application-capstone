@@ -1,0 +1,11 @@
+Superuser:
+ username: admin
+ password: AdminPass123
+
+Sample customer:
+ username: customer1
+ password: Customer1Pass
+
+To create accounts locally:
+ python manage.py createsuperuser
+ # or register via POST /api/auth/users/
